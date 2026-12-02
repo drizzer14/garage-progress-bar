@@ -1,5 +1,5 @@
 ==============================================================
- Garage Progress Bar  -  World of Tanks mod (EU 2.4.2.0)
+ Garage Progress Bar  -  World of Tanks mod (EU 2.4.2.1)
  by 14th_ua            version {VERSION}
 ==============================================================
 
@@ -27,12 +27,13 @@ WHAT IT DOES
 INSTALL  (2 steps)
     1) Extract this archive into your World of Tanks folder, so the
        files land in:
-           <World of Tanks>\mods\2.4.2.0\
+           <World of Tanks>\mods\x.x.x.x\
     2) Fully restart the game client (exit and relaunch).
 
-    The version folder (2.4.2.0) must match your installed client
-    version. If yours differs, move the .wotmod files into the
-    matching mods\<your-version>\ folder.
+    Here x.x.x.x is your installed game version (shown in the
+    launcher / game client), e.g. 2.4.2.1. If the folder in the
+    archive differs from yours, move the .wotmod files into your
+    own mods\x.x.x.x\ folder.
 
 DEPENDENCIES
     OpenWG GameFace is REQUIRED - the bar will not appear without it.
@@ -41,7 +42,7 @@ DEPENDENCIES
 
 UNINSTALL
     Delete com.14th_ua.garageprogressbar_{VERSION}.wotmod from
-    mods\<version>\ and restart. Leave GameFace if other mods use it.
+    mods\x.x.x.x\ and restart. Leave GameFace if other mods use it.
 
     Built for the Wargaming EU/global client only.
 
@@ -60,12 +61,12 @@ UNINSTALL
 ВСТАНОВЛЕННЯ  (2 кроки)
     1) Розпакуйте архів у теку World of Tanks так, щоб файли
        потрапили в:
-           <World of Tanks>\mods\2.4.2.0\
+           <World of Tanks>\mods\x.x.x.x\
     2) Повністю перезапустіть клієнт гри (вихід і повторний запуск).
 
-    Тека версії (2.4.2.0) має збігатися з версією вашого клієнта.
-    Якщо вона інша - перемістіть файли .wotmod у теку
-    mods\<ваша-версія>\, що відповідає вашій версії.
+    Тут x.x.x.x - встановлена версія гри (показана в лаунчері / клієнті
+    гри), напр. 2.4.2.1. Якщо тека в архіві інша - перемістіть файли
+    .wotmod у свою теку mods\x.x.x.x\.
 
 ЗАЛЕЖНОСТІ
     OpenWG GameFace ОБОВ'ЯЗКОВИЙ - без нього смуга не з'явиться.
@@ -74,7 +75,7 @@ UNINSTALL
 
 ВИДАЛЕННЯ
     Видаліть com.14th_ua.garageprogressbar_{VERSION}.wotmod з
-    mods\<версія>\ і перезапустіть. GameFace лишіть, якщо його
+    mods\x.x.x.x\ і перезапустіть. GameFace лишіть, якщо його
     використовують інші моди.
 
     Зроблено лише для клієнта Wargaming EU/global.

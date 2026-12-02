@@ -336,6 +336,28 @@ def _check_client_version():
     return problems, client
 
 
+# Player-facing install docs must say mods\x.x.x.x\ (wgmods.net moderation), never a
+# concrete game-version folder. ROOT-relative, forward-slashed; missing files skipped.
+_GENERIC_PATH_DOCS = ("installer/readme.wgmods.txt", "dist/INSTALL.txt", "README.md", "INSTALL.md")
+_CONCRETE_MODS_DIR_RE = re.compile(r"mods[\\/]\d+\.\d+\.\d+\.\d+[\\/]")
+
+
+def _concrete_mods_dirs(line):
+    """Pure per-line check: concrete mods\\<4-part version>\\ tokens in a player-facing line."""
+    return _CONCRETE_MODS_DIR_RE.findall(line)
+
+
+def _check_generic_mods_path():
+    """Rows (file, line, token) for concrete version folders in player-facing docs."""
+    rows = []
+    for rel in _GENERIC_PATH_DOCS:
+        text = _read_text(os.path.join(ROOT, rel.replace("/", os.sep)))
+        for lineno, line in enumerate((text or "").splitlines(), 1):
+            for tok in _concrete_mods_dirs(line):
+                rows.append((rel, lineno, tok))
+    return rows
+
+
 def _iter_files():
     for dirpath, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if d not in _SKIP_DIRS]
@@ -381,6 +403,12 @@ def main():
     client_docs = _scan_client_docs(client)
 
     rc = 0
+    concrete_dirs = _check_generic_mods_path()
+    if concrete_dirs:
+        print("Concrete version folder in player-facing docs (use mods\\x.x.x.x\\):")
+        for rel, lineno, tok in concrete_dirs:
+            print("  %s:%d  found %s" % (rel, lineno, tok))
+        rc = 1
     if client_docs:
         print("Stale client version in skills/CLAUDE.md (build_wgmods_zip.py says %s):"
               % client)
@@ -473,6 +501,11 @@ def demo():
     assert _client_drift("Confirmed " + "2.1.0.0 only.", "2.4.0.2") == []
     assert _client_drift("on client " + "2.1.0.0 it broke.", "2.4.0.2") == []
     assert _client_drift("Targets client " + "2.4.0.2 today.", "2.4.0.2") == []
+
+    # player-facing docs: concrete version folder flagged, generic x.x.x.x clean.
+    assert _concrete_mods_dirs("into mods" + "\\2.4.2.1\\ now") == ["mods\\2.4.2.1\\"]
+    assert _concrete_mods_dirs("into mods" + "/2.4.2.1/ now") == ["mods/2.4.2.1/"]
+    assert _concrete_mods_dirs("into mods\\x.x.x.x\\ now") == []
 
     # fail-soft: missing category data -> never flags, never errors.
     assert _scan_line(stale_vendor_line, set(), None, None) == []
