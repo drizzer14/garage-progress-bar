@@ -338,8 +338,11 @@ def _check_client_version():
 
 # Player-facing install docs must say mods\x.x.x.x\ (wgmods.net moderation), never a
 # concrete game-version folder. ROOT-relative, forward-slashed; missing files skipped.
-_GENERIC_PATH_DOCS = ("installer/readme.wgmods.txt", "dist/INSTALL.txt", "README.md", "INSTALL.md")
+_GENERIC_PATH_DOCS = ("installer/readme*.txt", "dist/INSTALL.txt", "README.md", "INSTALL.md")
 _CONCRETE_MODS_DIR_RE = re.compile(r"mods[\\/]\d+\.\d+\.\d+\.\d+[\\/]")
+_HISTORY_HEADING_RE = re.compile(
+    r"^\s*#+\s+(release notes|changelog|(version |release )?history)(\s*\(.*\))?\s*$",
+    re.IGNORECASE)
 
 
 def _concrete_mods_dirs(line):
@@ -347,14 +350,24 @@ def _concrete_mods_dirs(line):
     return _CONCRETE_MODS_DIR_RE.findall(line)
 
 
-def _check_generic_mods_path():
-    """Rows (file, line, token) for concrete version folders in player-facing docs."""
+def _check_generic_mods_path(root=None):
+    """Rows (file, line, token) for concrete version folders in player-facing docs.
+    Only a release-history heading section is exempt (fenced code never opens one)."""
+    import glob
+    root = root or ROOT
     rows = []
-    for rel in _GENERIC_PATH_DOCS:
-        text = _read_text(os.path.join(ROOT, rel.replace("/", os.sep)))
-        for lineno, line in enumerate((text or "").splitlines(), 1):
-            for tok in _concrete_mods_dirs(line):
-                rows.append((rel, lineno, tok))
+    for pattern in _GENERIC_PATH_DOCS:
+        for path in sorted(glob.glob(os.path.join(root, pattern.replace("/", os.sep)))):
+            rel = os.path.relpath(path, root).replace(os.sep, "/")
+            skip = fenced = False
+            for lineno, line in enumerate((_read_text(path) or "").splitlines(), 1):
+                if line.lstrip().startswith("```"):
+                    fenced = not fenced
+                elif not fenced and line.lstrip().startswith("#"):
+                    skip = bool(_HISTORY_HEADING_RE.match(line))
+                if not skip:
+                    for tok in _concrete_mods_dirs(line):
+                        rows.append((rel, lineno, tok))
     return rows
 
 

@@ -102,8 +102,8 @@ The `mods\x.x.x.x\` folder then holds the OpenWG GameFace `.wotmod` and
   (added by Aslain ModMenu), find **Garage Progress Bar**, and uncheck the hide options.
 
 **A game update stopped it from working.**
-- Game updates change the version folder. Move the `.wotmod` from the old
-  `mods\x.x.x.x\` (old version) into the `mods\x.x.x.x\` of the new version. A new client version may
+- Game updates change the version folder. Move the `.wotmod` files from the old
+  version's folder into the new version's folder. A new client version may
   also need a rebuilt mod — check for an updated release.
 
 **Special "7×7" / event hangars.**
