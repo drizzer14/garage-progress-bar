@@ -3,7 +3,7 @@
 In-game introspection + the real dev loop for this mod. **Not shipped** with the mod.
 
 ## Environment (this PC)
-- WoT install: `D:\Games\World_of_Tanks_EU`, version **2.4.2.1**. OpenWG Gameface installed (`mods\2.4.2.1\net.openwg`).
+- WoT install: `C:\Games\World_of_Tanks_EU`, version **2.4.2.1**. OpenWG Gameface installed (`mods\2.4.2.1\net.openwg`).
 - **Python 2.7.18** at `C:\Python27\python.exe` — packaging only (compiles `.pyc`; bytecode is 2.7-locked).
 - **Python 3.13** at `%LOCALAPPDATA%\Programs\Python\Python313\python.exe` — runs pytest + the REPL client.
 - Git at `C:\Program Files\Git\cmd\git.exe`, `core.longpaths=true` (needed for decompiled clones).
@@ -14,7 +14,7 @@ Loose `res_mods\<version>\scripts` does **not** load in 2.3, and `res_mods` outr
 
 ```
 # 1) close the WoT client (file locks); then build+deploy the real mod:
-& "C:\Python27\python.exe" build\deploy_wotmod.py "D:\Games\World_of_Tanks_EU" 2.4.2.1
+& "C:\Python27\python.exe" build\deploy_wotmod.py "C:\Games\World_of_Tanks_EU" 2.4.2.1
 # 2) relaunch the client.
 ```
 `deploy_wotmod.py` auto-cleans old `com.14th_ua.garageprogressbar_[0-9]*.wotmod` and loose leftovers.
@@ -25,7 +25,7 @@ the `.wotmod`, and the hangar sub-view re-fetches our assets each time its docum
 is rebuilt. So for **visual-only** (WGModResearch.js/.css) iteration:
 ```
 # client may stay running:
-& "<py3>" tools\dev\sync_gameface.py "D:\Games\World_of_Tanks_EU" 2.4.2.1
+& "<py3>" tools\dev\sync_gameface.py "C:\Games\World_of_Tanks_EU" 2.4.2.1
 # then in-game: switch to another screen (e.g. Tech Tree) and back to the Garage.
 ```
 This is ONLY for front-end assets. Python (mount/data) changes still need

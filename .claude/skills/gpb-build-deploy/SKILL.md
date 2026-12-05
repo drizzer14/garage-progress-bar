@@ -15,7 +15,7 @@ skill is the concrete wiring for the Garage Progress Bar.
 & "C:\Python27\python.exe" build/build_wotmod.py
 
 # Clean-build-and-deploy into a local install (Py 2.7, CLIENT CLOSED — file locks)
-& "C:\Python27\python.exe" build/deploy_wotmod.py "D:/Games/World_of_Tanks_EU" 2.4.2.1
+& "C:\Python27\python.exe" build/deploy_wotmod.py "C:/Games/World_of_Tanks_EU" 2.4.2.1
 & "C:\Python27\python.exe" build/deploy_wotmod.py          # uses deploy.local.json (gitignored)
 
 # Domain-layer tests (Py 3.13) — engine-free, no game needed
@@ -23,7 +23,7 @@ skill is the concrete wiring for the Garage Progress Bar.
 & "<py3>" -m pytest tests/test_resolver_techtree.py -q     # single file
 
 # Hot-reload JS/CSS ONLY, no relaunch (Py 3.13) — then switch screens in-game to refresh
-& "<py3>" tools/dev/sync_gameface.py "D:/Games/World_of_Tanks_EU" 2.4.2.1
+& "<py3>" tools/dev/sync_gameface.py "C:/Games/World_of_Tanks_EU" 2.4.2.1
 ```
 `<py3>` = `%LOCALAPPDATA%\Programs\Python\Python313\python.exe`.
 

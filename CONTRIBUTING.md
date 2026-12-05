@@ -41,7 +41,7 @@ python build/build_wotmod.py        # -> dist/com.14th_ua.garageprogressbar_<ver
 ## Build + deploy into a local WoT install (Python 2.7.18, client CLOSED)
 
 ```sh
-python build/deploy_wotmod.py "D:/Games/World_of_Tanks_EU" 2.4.2.1
+python build/deploy_wotmod.py "C:/Games/World_of_Tanks_EU" 2.4.2.1
 # or create deploy.local.json (gitignored): { "wot_path": "...", "version": "2.4.2.1" }
 python build/deploy_wotmod.py
 ```
