@@ -52,7 +52,7 @@ upgrades without leaving the Garage. **Hover** any tick or icon for a tooltip.
 
 | Requirement | Detail |
 |-------------|--------|
-| **Game** | World of Tanks **EU 2.4.2.1** (Wargaming global client). Built for World of Tanks 2.4.2.1. |
+| **Game** | World of Tanks **EU 2.4.2.2** (Wargaming global client). Built for World of Tanks 2.4.2.2. |
 | **Required** | **OpenWG GameFace** 1.2.2+ — install it first, or the bar will not appear. From [wgmods.net](https://wgmods.net) or [gitlab.com/openwg/wot.gameface](https://gitlab.com/openwg/wot.gameface). |
 | **Optional** | **Aslain ModMenu** + **ModsList** — add the mod's options to the in-game "Modification list" window. The installer bundles both; without them the bar simply shows everywhere with no toggles. Most modpacks already include them. |
 
@@ -63,7 +63,7 @@ upgrades without leaving the Garage. **Hover** any tick or icon for a tooltip.
 [**GitHub Releases**](https://github.com/drizzer14/garage-progress-bar/releases)
 page and run it (close the game first). It finds your World of Tanks folder, installs
 the mod into `mods\x.x.x.x\` (where x.x.x.x is your installed game version, shown in the
-launcher / game client, e.g. 2.4.2.1), and adds **OpenWG GameFace**, **Aslain ModMenu** and
+launcher / game client, e.g. 2.4.2.2), and adds **OpenWG GameFace**, **Aslain ModMenu** and
 **ModsList** if you don't already have them. On each run it also checks GitHub and offers to
 fetch the newest installer, so a copy you keep around stays current.
 
@@ -190,7 +190,7 @@ Building, deploying, testing, and the repo layout are documented in
 
 | Вимога | Деталі |
 |--------|--------|
-| **Гра** | World of Tanks **EU 2.4.2.1** (глобальний клієнт Wargaming). Зібрано для цієї версії. |
+| **Гра** | World of Tanks **EU 2.4.2.2** (глобальний клієнт Wargaming). Зібрано для цієї версії. |
 | **Обов'язково** | **OpenWG GameFace** 1.2.2+ — встановіть першим, інакше смуга не з'явиться. З [wgmods.net](https://wgmods.net) або [gitlab.com/openwg/wot.gameface](https://gitlab.com/openwg/wot.gameface). |
 | **Необов'язково** | **Aslain ModMenu** + **ModsList** — додають параметри мода у вікно «Список модифікацій» у грі. Інсталятор містить обидва; без них смуга просто показується скрізь без перемикачів. Більшість модпаків уже містять їх. |
 
@@ -200,7 +200,7 @@ Building, deploying, testing, and the repo layout are documented in
 **`GarageProgressBar-Setup-<version>.exe`** зі сторінки
 [**релізів на GitHub**](https://github.com/drizzer14/garage-progress-bar/releases)
 і запустіть (спершу закрийте гру). Він знаходить папку World of Tanks, встановлює мод
-у `mods\x.x.x.x\` (де x.x.x.x — встановлена версія гри, напр. 2.4.2.1) і додає **OpenWG GameFace**, **Aslain ModMenu** та **ModsList**,
+у `mods\x.x.x.x\` (де x.x.x.x — встановлена версія гри, напр. 2.4.2.2) і додає **OpenWG GameFace**, **Aslain ModMenu** та **ModsList**,
 якщо їх ще немає. Під час кожного запуску він також перевіряє GitHub і пропонує завантажити
 найновіший інсталятор, тож збережена копія залишається актуальною.
 

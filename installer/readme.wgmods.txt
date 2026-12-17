@@ -1,5 +1,5 @@
 ==============================================================
- Garage Progress Bar  -  World of Tanks mod (EU 2.4.2.1)
+ Garage Progress Bar  -  World of Tanks mod (EU 2.4.2.2)
  by 14th_ua            version {VERSION}
 ==============================================================
 
@@ -31,7 +31,7 @@ INSTALL  (2 steps)
     2) Fully restart the game client (exit and relaunch).
 
     Here x.x.x.x is your installed game version (shown in the
-    launcher / game client), e.g. 2.4.2.1. If the folder in the
+    launcher / game client), e.g. 2.4.2.2. If the folder in the
     archive differs from yours, move the .wotmod files into your
     own mods\x.x.x.x\ folder.
 
@@ -65,7 +65,7 @@ UNINSTALL
     2) Повністю перезапустіть клієнт гри (вихід і повторний запуск).
 
     Тут x.x.x.x - встановлена версія гри (показана в лаунчері / клієнті
-    гри), напр. 2.4.2.1. Якщо тека в архіві інша - перемістіть файли
+    гри), напр. 2.4.2.2. Якщо тека в архіві інша - перемістіть файли
     .wotmod у свою теку mods\x.x.x.x\.
 
 ЗАЛЕЖНОСТІ
