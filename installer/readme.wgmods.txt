@@ -9,7 +9,7 @@ your World of Tanks folder and restart the game.
 WHAT'S IN THE BOX
     com.14th_ua.garageprogressbar_{VERSION}.wotmod   the mod
     net.openwg.gameface_1.2.2.wotmod                 REQUIRED dependency
-    aslain.modmenu_2.1.06.wotmod                     optional (settings)
+    aslain.modmenu_2.1.22.wotmod                     optional (settings)
     me.poliroid.modslistapi_1.8.0.wotmod             optional (Modification list window)
 
 
@@ -22,7 +22,8 @@ WHAT IT DOES
     vehicle's tech-tree research, Field Modifications, Elite Levels
     (prestige), and Tier XI skill-tree upgrades. It uses the game's
     own icons and hover tooltips, and updates live when you switch
-    vehicles.
+    vehicles. Clicking the final Tier XI upgrade opens the game's
+    skill tree, where you complete the upgrade.
 
 INSTALL  (2 steps)
     1) Extract this archive into your World of Tanks folder, so the
@@ -56,7 +57,8 @@ UNINSTALL
     дереві розвитку, Польові модифікації, Елітні рівні (престиж)
     та прокачування дерева навичок Рівня XI. Використовує рідні
     іконки гри й підказки при наведенні та оновлюється миттєво,
-    коли ви змінюєте техніку.
+    коли ви змінюєте техніку. Клік по останньому покращенню Рівня XI
+    відкриває дерево навичок гри, де ви завершуєте покращення.
 
 ВСТАНОВЛЕННЯ  (2 кроки)
     1) Розпакуйте архів у теку World of Tanks так, щоб файли

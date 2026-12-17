@@ -28,7 +28,7 @@ This build targets the Wargaming EU/global client (version 2.4.2.2).
 ## Install with the installer (recommended)
 
 1. Close World of Tanks completely (exit the Game Center launcher too).
-2. Run **`GarageProgressBar-Setup-12.0.0.exe`**.
+2. Run **`GarageProgressBar-Setup-12.1.0.exe`**.
 3. Confirm your World of Tanks folder when the installer shows it — the folder that
    contains `version.xml`. The installer detects it automatically in most cases.
 4. If a newer version is available on GitHub, the installer offers to download and
@@ -62,14 +62,14 @@ installer. OpenWG GameFace and Aslain ModMenu stay in place for other mods that 
    e.g. 2.4.2.2. After a game update the version changes and you move the mod into the
    new version folder.
 
-3. Copy **`com.14th_ua.garageprogressbar_12.0.0.wotmod`** into that folder.
+3. Copy **`com.14th_ua.garageprogressbar_12.1.0.wotmod`** into that folder.
 4. Delete any older version of this mod from the same folder first. **If you used a
    release before the rename, also delete the old `com.drizzer14.wgmod_*.wotmod`** —
    otherwise both load and you get two bars.
 5. Fully restart the game client: exit completely and relaunch.
 
 The `mods\x.x.x.x\` folder then holds the OpenWG GameFace `.wotmod` and
-`com.14th_ua.garageprogressbar_12.0.0.wotmod`.
+`com.14th_ua.garageprogressbar_12.1.0.wotmod`.
 
 ---
 
@@ -115,7 +115,7 @@ The `mods\x.x.x.x\` folder then holds the OpenWG GameFace `.wotmod` and
 ## Uninstalling
 
 Remove the mod through its Windows **Apps & features** entry, or delete
-`com.14th_ua.garageprogressbar_12.0.0.wotmod` from `mods\x.x.x.x\`, then restart the client.
+`com.14th_ua.garageprogressbar_12.1.0.wotmod` from `mods\x.x.x.x\`, then restart the client.
 
 ---
 

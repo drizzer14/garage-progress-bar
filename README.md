@@ -19,8 +19,10 @@ stock progress bars. It updates live as you switch vehicles or earn XP.
 - **Potential Tier XI** — an opt-in projection on Tier X vehicles that have no Tier XI of their own, measuring your banked XP against the Tier XI unlock cost.
 - **Fully Progressed** — a golden bar once nothing is left to research, upgrade, or unlock, listing every finished progression type with its total XP cost. Each type's tooltip itemizes what was completed and what each item cost: the researched items, every Field Modification level, the skill tree's final upgrade, and each exclusive reward with the level it unlocks at. On Tier XI vehicles the header carries the same unlocked/total skill counter the Tier XI skill tree bar shows.
 
-**Click the bar** to research modules, unlock the next vehicle, or apply Tier XI
-upgrades without leaving the Garage. **Hover** any tick or icon for a tooltip.
+**Click the bar** to research modules, unlock the next vehicle, or unlock Field
+Modification steps and Tier XI upgrade steps without leaving the Garage. Clicking the
+**final Tier XI upgrade** opens the game's own skill tree, where you complete the
+upgrade. **Hover** any tick or icon for a tooltip.
 
 ### Every progression type
 

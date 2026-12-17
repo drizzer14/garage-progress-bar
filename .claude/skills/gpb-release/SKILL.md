@@ -78,7 +78,7 @@ pwsh installer\build_installer.ps1                   # -> dist\GarageProgressBar
 The installer needs the `.wotmod` already built and ALL THREE vendor payloads present
 (`build_installer.ps1` throws if any is missing):
 `installer\vendor\net.openwg.gameface_1.2.2.wotmod`,
-`installer\vendor\aslain.modmenu_2.1.06.wotmod`, and
+`installer\vendor\aslain.modmenu_2.1.22.wotmod`, and
 `installer\vendor\me.poliroid.modslistapi_1.8.0.wotmod`.
 
 Consumer zip (no committed generator — hand-assemble): bump `dist\INSTALL.txt` version, then
