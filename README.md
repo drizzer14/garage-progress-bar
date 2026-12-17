@@ -20,7 +20,7 @@ stock progress bars. It updates live as you switch vehicles or earn XP.
 - **Fully Progressed** — a golden bar once nothing is left to research, upgrade, or unlock, listing every finished progression type with its total XP cost. Each type's tooltip itemizes what was completed and what each item cost: the researched items, every Field Modification level, the skill tree's final upgrade, and each exclusive reward with the level it unlocks at. On Tier XI vehicles the header carries the same unlocked/total skill counter the Tier XI skill tree bar shows.
 
 **Click the bar** to research modules, unlock the next vehicle, or unlock Field
-Modification steps and Tier XI upgrade steps without leaving the Garage. Clicking the
+Modification steps without leaving the Garage. Clicking the
 **final Tier XI upgrade** opens the game's own skill tree, where you complete the
 upgrade. **Hover** any tick or icon for a tooltip.
 
@@ -159,8 +159,9 @@ Building, deploying, testing, and the repo layout are documented in
 - **Повністю пройдено** — золота смуга, коли вже нічого досліджувати, вдосконалювати чи відкривати: перелічує кожен завершений тип прогресу з підсумковою вартістю в досвіді. Підказка кожного типу деталізує, що саме завершено і скільки це коштувало: досліджені елементи, кожен рівень Польових модифікацій, фінальне вдосконалення дерева навичок і кожну ексклюзивну нагороду з рівнем, на якому вона відкривається. На техніці XI рівня в заголовку показано той самий лічильник навичок, що й у смузі дерева навичок XI рівня.
 
 **Натисніть на смугу**, щоб досліджувати модулі, відкрити наступну техніку або
-застосувати вдосконалення XI рівня прямо з Ангара. **Наведіть** курсор на позначку
-чи іконку, щоб побачити підказку.
+розблокувати кроки Польових модифікацій прямо з Ангара. Клік по останньому
+вдосконаленню XI рівня відкриває дерево навичок гри, де ви й завершуєте
+вдосконалення. **Наведіть** курсор на позначку чи іконку, щоб побачити підказку.
 
 ### Кожен тип прогресу
 
